@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nebula Net</title>
+    <meta name="description" content="A compact arcade game about catching star motes with an energy net.">
+    <link rel="icon" href="./assets/nebula-net-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game" aria-labelledby="title">
+        <header class="mast">
+          <div class="brand">
+            <img src="./assets/nebula-net-mark.svg" alt="" aria-hidden="true">
+            <div>
+              <h1 id="title">Nebula Net</h1>
+              <p>Sweep the net through calm motes. Avoid unstable sparks before the charge burns out.</p>
+            </div>
+          </div>
+          <button id="pauseButton" type="button">Pause</button>
+        </header>
+
+        <section class="stats" aria-label="Run stats">
+          <div><span>Score</span><strong id="score">0</strong></div>
+          <div><span>Best</span><strong id="best">0</strong></div>
+          <div><span>Charge</span><strong id="charge">100</strong></div>
+          <div><span>Combo</span><strong id="combo">x1</strong></div>
+        </section>
+
+        <div class="field-wrap">
+          <canvas id="field" width="960" height="560" aria-label="Nebula Net starfield"></canvas>
+          <div id="overlay" class="overlay is-hidden">
+            <strong id="overlayTitle">Paused</strong>
+            <span id="overlayText">Press Space or Resume to continue.</span>
+            <button id="restartButton" type="button">Restart Run</button>
+          </div>
+        </div>
+
+        <footer class="controls" aria-label="Game controls">
+          <button type="button" id="centerButton">Center Net</button>
+          <button type="button" id="restartFooterButton">Restart</button>
+        </footer>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
